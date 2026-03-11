@@ -1,0 +1,6 @@
+.env
+logs/*.log
+__pycache__/
+*.pyc
+logs/.summary_*
+screenlog.*
